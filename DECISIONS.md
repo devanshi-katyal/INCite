@@ -15,3 +15,5 @@
 - 2026-12-03 — Added `lib/errors.ts` (`AppError`), `lib/logger.ts`, and `lib/llm/sanitize-schema.ts` in Milestone 6 — `AppError` and structured logging are required by `GeminiProvider` retries/timeouts and `SPEC.md` §3/§10.
 - 2026-12-03 — Added optional `promptName?: string` on `LLMProvider` call args (`lib/llm/provider.ts`) — lets `FakeProvider` key canned responses by prompt `name` and `GeminiProvider` log prompt names without logging full prompts.
 - 2026-12-03 — Normalized `total` via `Number(capped.toPrecision(12))` before rounding to 1 decimal in `lib/pipeline/score-product.ts` — avoids IEEE-754 drift (e.g., `1.5 * 0.7 = 1.0499999999999998`) rounding `1.05` down to `1.0`.
+- 2026-12-03 — Included `abstract` on `ResearchedClaim` in `lib/pipeline/research-ingredient.ts` (stripped before `ProductReport.citations`) — needed by `verifyNarrative` (§8.11 step 3) to verify `title + abstract` contains mentioned ingredients.
+- 2026-12-03 — Added `scripts/smoke-analyze.ts` (explicitly requested in Milestone 8) — end-to-end CLI smoke test for `analyzeProduct`.

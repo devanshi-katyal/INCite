@@ -535,3 +535,40 @@ export async function saveRuleCitations(
     }
   });
 }
+
+export interface EnsureIngredientInput {
+  canonical: string;
+  displayName: string;
+  slug: string;
+  synonyms: string[];
+  role: string;
+  activeClass: string | null;
+  isCuratedActive: boolean;
+  isFlagged: boolean;
+  pubmedTerms: string[];
+}
+
+export async function ensureIngredientsExist(
+  items: EnsureIngredientInput[],
+): Promise<void> {
+  if (items.length === 0) {
+    return;
+  }
+
+  await db
+    .insert(ingredients)
+    .values(
+      items.map((item) => ({
+        canonical: item.canonical.toLowerCase().trim(),
+        displayName: item.displayName,
+        slug: item.slug,
+        synonyms: item.synonyms,
+        role: item.role,
+        activeClass: item.activeClass,
+        isCuratedActive: item.isCuratedActive,
+        isFlagged: item.isFlagged,
+        pubmedTerms: item.pubmedTerms,
+      })),
+    )
+    .onConflictDoNothing({ target: ingredients.canonical });
+}
