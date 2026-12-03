@@ -11,3 +11,7 @@
 - 2026-12-03 — Added `--conditions=react-server --env-file-if-exists=.env.local` to `tsx` scripts in `package.json` — lets CLI scripts load `.env.local` and import `server-only` modules in Node 22+.
 - 2026-12-03 — Added `stopNodes: ["*.ArticleTitle", "*.AbstractText"]` + `cleanXmlText` in `lib/sources/pubmed.ts` — prevents `fast-xml-parser` from scrambling inline `<i>`/`<sup>` words in PubMed titles and abstracts while preserving `p < 0.05` entities.
 - 2026-12-03 — Added `scripts/record-pubmed-fixtures.ts` (explicitly requested in Milestone 5) — one-off fixture recorder for real PubMed API responses.
+- 2026-12-03 — Verified `responseJsonSchema` (with raw `z.toJSONSchema`) works directly against Gemini (`gemini-3.5-flash-lite`), with `responseSchema` + `lib/llm/sanitize-schema.ts` kept as automatic fallback on 400 schema rejection (`SPEC.md` §7.4).
+- 2026-12-03 — Added `lib/errors.ts` (`AppError`), `lib/logger.ts`, and `lib/llm/sanitize-schema.ts` in Milestone 6 — `AppError` and structured logging are required by `GeminiProvider` retries/timeouts and `SPEC.md` §3/§10.
+- 2026-12-03 — Added optional `promptName?: string` on `LLMProvider` call args (`lib/llm/provider.ts`) — lets `FakeProvider` key canned responses by prompt `name` and `GeminiProvider` log prompt names without logging full prompts.
+- 2026-12-03 — Normalized `total` via `Number(capped.toPrecision(12))` before rounding to 1 decimal in `lib/pipeline/score-product.ts` — avoids IEEE-754 drift (e.g., `1.5 * 0.7 = 1.0499999999999998`) rounding `1.05` down to `1.0`.
