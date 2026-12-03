@@ -5,3 +5,7 @@
 - 2026-12-03 — Selected shadcn/ui Radix preset (`radix-nova`) and generated `components.json` + `lib/utils.ts` via `shadcn` CLI — standard Radix primitives match `SPEC.md` §11.1.
 - 2026-12-03 — Configured `allowBuilds` (`esbuild: true`, `protobufjs: false`, `sharp: false`, `unrs-resolver: false`) in `pnpm-workspace.yaml` — required by pnpm v12 so `esbuild` builds for Vitest/tsx while ignoring unused build scripts.
 - 2026-12-03 — Typed `RootLayout` props with `Readonly<{ children: React.ReactNode }>` instead of `LayoutProps<"/">` in `app/layout.tsx` — allows `pnpm typecheck` (`tsc --noEmit`) to pass in CI before `next build`.
+- 2026-12-03 — Strip Unicode superscript footnote digits (`¹²³⁴⁵⁶⁷⁸⁹⁰`) before `.normalize("NFKC")` in `lib/inci/parse-inci.ts` — `NFKC` turns `¹²³` into ASCII digits, which must stay distinguishable from legitimate numbered INCI names like `Quaternium-15`.
+- 2026-12-03 — Omitted `import "server-only";` from `lib/db/schema.ts` while keeping it on `lib/db/client.ts` and `lib/db/queries.ts` — `drizzle-kit` loads `schema.ts` in plain Node without `react-server` conditions.
+- 2026-12-03 — Added `scripts/lib/csv.ts` for RFC-4180 CSV parsing and CosIng header scanning — avoids adding an external CSV dependency outside `SPEC.md` §1.
+- 2026-12-03 — Added `--conditions=react-server --env-file-if-exists=.env.local` to `tsx` scripts in `package.json` — lets CLI scripts load `.env.local` and import `server-only` modules in Node 22+.

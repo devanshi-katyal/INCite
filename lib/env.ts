@@ -9,6 +9,10 @@ export const EnvSchema = z.object({
   GEMINI_API_KEY: z.string().min(1, "GEMINI_API_KEY is required"),
   GEMINI_MODEL: z.string().min(1, "GEMINI_MODEL is required"),
   DATABASE_URL: z.string().min(1, "DATABASE_URL is required"),
+  DATABASE_URL_MIGRATIONS: z.preprocess(
+    emptyToUndefined,
+    z.string().min(1).optional(),
+  ),
   NCBI_API_KEY: z.string().min(1, "NCBI_API_KEY is required"),
   NCBI_EMAIL: z.string().min(1, "NCBI_EMAIL is required"),
   OBF_USER_AGENT: z.string().min(1, "OBF_USER_AGENT is required"),

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "missing_spf_am",
+    "kind": "gap",
+    "severity": "warning",
+    "type": "missing_in_slot",
+    "params": { "activeClass": "uv_filter", "slot": "AM" },
+    "message": "Your morning routine has no sunscreen. Daily sunscreen is one of the best-supported steps for preventing dark spots and early ageing.",
+    "pubmedQuery": "sunscreen[tiab] AND (photoaging[tiab] OR hyperpigmentation[tiab] OR \"skin aging\"[tiab]) AND (randomized controlled trial[pt] OR systematic review[pt])",
+    "pmids": []
+  },
+  {
+    "id": "retinoid_with_aha_bha_same_slot",
+    "kind": "conflict",
+    "severity": "caution",
+    "type": "same_slot_pair",
+    "params": { "a": ["retinoid"], "b": ["aha", "bha"] },
+    "message": "Using a retinoid and an exfoliating acid in the same routine can increase irritation. Try them on different nights.",
+    "pubmedQuery": "(retinoid[tiab] OR retinol[tiab] OR tretinoin[tiab]) AND (\"glycolic acid\"[tiab] OR \"salicylic acid\"[tiab] OR \"alpha hydroxy\"[tiab]) AND (irritation[tiab] OR tolerability[tiab])",
+    "pmids": []
+  },
+  {
+    "id": "retinoid_with_bpo_same_slot",
+    "kind": "conflict",
+    "severity": "info",
+    "type": "same_slot_pair",
+    "params": { "a": ["retinoid"], "b": ["benzoyl_peroxide"] },
+    "message": "Benzoyl peroxide can make some retinoids less stable and the pair can be drying. Many people use one in the morning and one at night.",
+    "pubmedQuery": "tretinoin[tiab] AND \"benzoyl peroxide\"[tiab] AND (stability[tiab] OR degradation[tiab] OR combination[tiab])",
+    "pmids": []
+  },
+  {
+    "id": "multiple_retinoids",
+    "kind": "redundancy",
+    "severity": "caution",
+    "type": "duplicate_class",
+    "params": { "activeClass": "retinoid", "minCount": 2 },
+    "message": "More than one product has a retinoid. Stacking them usually adds irritation, not results.",
+    "pubmedQuery": "(retinoid[tiab] OR retinol[tiab]) AND (irritation[tiab] OR \"retinoid dermatitis\"[tiab]) AND topical[tiab]",
+    "pmids": []
+  },
+  {
+    "id": "multiple_vitamin_c",
+    "kind": "redundancy",
+    "severity": "info",
+    "type": "duplicate_class",
+    "params": { "activeClass": "vitamin_c", "minCount": 2 },
+    "message": "More than one product has vitamin C. One is usually enough.",
+    "pubmedQuery": "\"ascorbic acid\"[tiab] AND topical[tiab] AND (concentration[tiab] OR \"dose response\"[tiab])",
+    "pmids": []
+  },
+  {
+    "id": "multiple_niacinamide",
+    "kind": "redundancy",
+    "severity": "info",
+    "type": "duplicate_class",
+    "params": { "activeClass": "niacinamide", "minCount": 3 },
+    "message": "Three or more products contain niacinamide. That's more than you need.",
+    "pubmedQuery": "niacinamide[tiab] AND topical[tiab] AND (concentration[tiab] OR tolerability[tiab])",
+    "pmids": []
+  },
+  {
+    "id": "pregnancy_retinoid",
+    "kind": "safety",
+    "severity": "warning",
+    "type": "profile_class",
+    "params": {
+      "profile": "pregnant_or_breastfeeding",
+      "activeClass": ["retinoid"]
+    },
+    "message": "Retinoids are generally avoided during pregnancy and breastfeeding. Please check with your doctor.",
+    "pubmedQuery": "(retinoid[tiab] OR tretinoin[tiab]) AND topical[tiab] AND pregnancy[tiab]",
+    "pmids": []
+  },
+  {
+    "id": "pregnancy_hydroquinone",
+    "kind": "safety",
+    "severity": "warning",
+    "type": "profile_class",
+    "params": {
+      "profile": "pregnant_or_breastfeeding",
+      "activeClass": ["hydroquinone"]
+    },
+    "message": "Hydroquinone is often avoided during pregnancy. Please check with your doctor.",
+    "pubmedQuery": "hydroquinone[tiab] AND pregnancy[tiab]",
+    "pmids": []
+  },
+  {
+    "id": "over_exfoliation",
+    "kind": "over_exfoliation",
+    "severity": "caution",
+    "type": "weekly_exfoliation",
+    "params": {
+      "classes": ["aha", "bha", "pha", "retinoid"],
+      "maxPerWeekSensitive": 3,
+      "maxPerWeek": 7
+    },
+    "message": "You're exfoliating a lot each week. Too much can cause redness, stinging and peeling.",
+    "pubmedQuery": "(chemical peel[tiab] OR \"alpha hydroxy acid\"[tiab] OR exfoliation[tiab]) AND (irritation[tiab] OR \"skin barrier\"[tiab] OR \"adverse effects\"[tiab])",
+    "pmids": []
+  },
+  {
+    "id": "vitc_niacinamide_ok",
+    "kind": "good_combo",
+    "severity": "info",
+    "type": "pair_present",
+    "params": { "a": ["vitamin_c"], "b": ["niacinamide"] },
+    "message": "Good news: vitamin C and niacinamide can be used together. The old advice to keep them apart isn't supported by current evidence.",
+    "pubmedQuery": "niacinamide[tiab] AND (\"ascorbic acid\"[tiab] OR \"vitamin C\"[tiab]) AND (combination[tiab] OR stability[tiab] OR formulation[tiab])",
+    "pmids": []
+  }
+]
+

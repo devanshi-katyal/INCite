@@ -1,0 +1,427 @@
+[
+  {
+    "canonical": "retinol",
+    "displayName": "Retinol",
+    "synonyms": ["vitamin a"],
+    "activeClass": "retinoid",
+    "pubmedTerms": ["retinol"]
+  },
+  {
+    "canonical": "retinal",
+    "displayName": "Retinal",
+    "synonyms": ["retinaldehyde"],
+    "activeClass": "retinoid",
+    "pubmedTerms": ["retinaldehyde"]
+  },
+  {
+    "canonical": "retinyl palmitate",
+    "displayName": "Retinyl Palmitate",
+    "synonyms": [],
+    "activeClass": "retinoid",
+    "pubmedTerms": ["retinyl palmitate"]
+  },
+  {
+    "canonical": "hydroxypinacolone retinoate",
+    "displayName": "Hydroxypinacolone Retinoate",
+    "synonyms": ["granactive retinoid"],
+    "activeClass": "retinoid",
+    "pubmedTerms": ["hydroxypinacolone retinoate"]
+  },
+  {
+    "canonical": "adapalene",
+    "displayName": "Adapalene",
+    "synonyms": [],
+    "activeClass": "retinoid",
+    "pubmedTerms": ["adapalene"]
+  },
+  {
+    "canonical": "bakuchiol",
+    "displayName": "Bakuchiol",
+    "synonyms": [],
+    "activeClass": "antioxidant",
+    "pubmedTerms": ["bakuchiol"]
+  },
+  {
+    "canonical": "glycolic acid",
+    "displayName": "Glycolic Acid",
+    "synonyms": [],
+    "activeClass": "aha",
+    "pubmedTerms": ["glycolic acid"]
+  },
+  {
+    "canonical": "lactic acid",
+    "displayName": "Lactic Acid",
+    "synonyms": [],
+    "activeClass": "aha",
+    "pubmedTerms": ["lactic acid"]
+  },
+  {
+    "canonical": "mandelic acid",
+    "displayName": "Mandelic Acid",
+    "synonyms": [],
+    "activeClass": "aha",
+    "pubmedTerms": ["mandelic acid"]
+  },
+  {
+    "canonical": "salicylic acid",
+    "displayName": "Salicylic Acid",
+    "synonyms": ["bha", "beta hydroxy acid"],
+    "activeClass": "bha",
+    "pubmedTerms": ["salicylic acid"]
+  },
+  {
+    "canonical": "gluconolactone",
+    "displayName": "Gluconolactone",
+    "synonyms": ["pha"],
+    "activeClass": "pha",
+    "pubmedTerms": ["gluconolactone", "polyhydroxy acid"]
+  },
+  {
+    "canonical": "lactobionic acid",
+    "displayName": "Lactobionic Acid",
+    "synonyms": [],
+    "activeClass": "pha",
+    "pubmedTerms": ["lactobionic acid"]
+  },
+  {
+    "canonical": "ascorbic acid",
+    "displayName": "Vitamin C (Ascorbic Acid)",
+    "synonyms": ["l-ascorbic acid", "vitamin c"],
+    "activeClass": "vitamin_c",
+    "pubmedTerms": ["ascorbic acid", "vitamin C"]
+  },
+  {
+    "canonical": "sodium ascorbyl phosphate",
+    "displayName": "Sodium Ascorbyl Phosphate",
+    "synonyms": [],
+    "activeClass": "vitamin_c",
+    "pubmedTerms": ["sodium ascorbyl phosphate"]
+  },
+  {
+    "canonical": "magnesium ascorbyl phosphate",
+    "displayName": "Magnesium Ascorbyl Phosphate",
+    "synonyms": [],
+    "activeClass": "vitamin_c",
+    "pubmedTerms": ["magnesium ascorbyl phosphate"]
+  },
+  {
+    "canonical": "ascorbyl glucoside",
+    "displayName": "Ascorbyl Glucoside",
+    "synonyms": [],
+    "activeClass": "vitamin_c",
+    "pubmedTerms": ["ascorbyl glucoside"]
+  },
+  {
+    "canonical": "3-o-ethyl ascorbic acid",
+    "displayName": "Ethyl Ascorbic Acid",
+    "synonyms": ["ethyl ascorbic acid"],
+    "activeClass": "vitamin_c",
+    "pubmedTerms": ["ethyl ascorbic acid"]
+  },
+  {
+    "canonical": "tetrahexyldecyl ascorbate",
+    "displayName": "Tetrahexyldecyl Ascorbate",
+    "synonyms": ["ascorbyl tetraisopalmitate"],
+    "activeClass": "vitamin_c",
+    "pubmedTerms": ["tetrahexyldecyl ascorbate", "ascorbyl tetraisopalmitate"]
+  },
+  {
+    "canonical": "niacinamide",
+    "displayName": "Niacinamide",
+    "synonyms": ["nicotinamide", "vitamin b3"],
+    "activeClass": "niacinamide",
+    "pubmedTerms": ["niacinamide", "nicotinamide"]
+  },
+  {
+    "canonical": "azelaic acid",
+    "displayName": "Azelaic Acid",
+    "synonyms": [],
+    "activeClass": "azelaic_acid",
+    "pubmedTerms": ["azelaic acid"]
+  },
+  {
+    "canonical": "benzoyl peroxide",
+    "displayName": "Benzoyl Peroxide",
+    "synonyms": [],
+    "activeClass": "benzoyl_peroxide",
+    "pubmedTerms": ["benzoyl peroxide"]
+  },
+  {
+    "canonical": "tranexamic acid",
+    "displayName": "Tranexamic Acid",
+    "synonyms": [],
+    "activeClass": "brightening",
+    "pubmedTerms": ["tranexamic acid"]
+  },
+  {
+    "canonical": "alpha-arbutin",
+    "displayName": "Alpha-Arbutin",
+    "synonyms": ["alpha arbutin"],
+    "activeClass": "brightening",
+    "pubmedTerms": ["alpha-arbutin", "arbutin"]
+  },
+  {
+    "canonical": "arbutin",
+    "displayName": "Arbutin",
+    "synonyms": [],
+    "activeClass": "brightening",
+    "pubmedTerms": ["arbutin"]
+  },
+  {
+    "canonical": "kojic acid",
+    "displayName": "Kojic Acid",
+    "synonyms": [],
+    "activeClass": "brightening",
+    "pubmedTerms": ["kojic acid"]
+  },
+  {
+    "canonical": "glycyrrhiza glabra root extract",
+    "displayName": "Licorice Root Extract",
+    "synonyms": ["licorice extract", "glabridin"],
+    "activeClass": "brightening",
+    "pubmedTerms": ["licorice extract", "glabridin"]
+  },
+  {
+    "canonical": "hydroquinone",
+    "displayName": "Hydroquinone",
+    "synonyms": [],
+    "activeClass": "hydroquinone",
+    "pubmedTerms": ["hydroquinone"]
+  },
+  {
+    "canonical": "sodium hyaluronate",
+    "displayName": "Hyaluronic Acid (Sodium Hyaluronate)",
+    "synonyms": [
+      "hyaluronic acid",
+      "hydrolyzed hyaluronic acid",
+      "sodium hyaluronate crosspolymer"
+    ],
+    "activeClass": "humectant_active",
+    "pubmedTerms": ["hyaluronic acid topical"]
+  },
+  {
+    "canonical": "panthenol",
+    "displayName": "Panthenol (Vitamin B5)",
+    "synonyms": ["d-panthenol", "dexpanthenol", "provitamin b5"],
+    "activeClass": "soothing",
+    "pubmedTerms": ["dexpanthenol"]
+  },
+  {
+    "canonical": "urea",
+    "displayName": "Urea",
+    "synonyms": [],
+    "activeClass": "humectant_active",
+    "pubmedTerms": ["urea cream"]
+  },
+  {
+    "canonical": "ceramide np",
+    "displayName": "Ceramide NP",
+    "synonyms": ["ceramide 3"],
+    "activeClass": "barrier_lipid",
+    "pubmedTerms": ["ceramide"]
+  },
+  {
+    "canonical": "ceramide ap",
+    "displayName": "Ceramide AP",
+    "synonyms": ["ceramide 6 ii"],
+    "activeClass": "barrier_lipid",
+    "pubmedTerms": ["ceramide"]
+  },
+  {
+    "canonical": "ceramide eop",
+    "displayName": "Ceramide EOP",
+    "synonyms": ["ceramide 1"],
+    "activeClass": "barrier_lipid",
+    "pubmedTerms": ["ceramide"]
+  },
+  {
+    "canonical": "cholesterol",
+    "displayName": "Cholesterol",
+    "synonyms": [],
+    "activeClass": "barrier_lipid",
+    "pubmedTerms": ["ceramide cholesterol fatty acid"]
+  },
+  {
+    "canonical": "allantoin",
+    "displayName": "Allantoin",
+    "synonyms": [],
+    "activeClass": "soothing",
+    "pubmedTerms": ["allantoin"]
+  },
+  {
+    "canonical": "centella asiatica extract",
+    "displayName": "Centella Asiatica (Cica)",
+    "synonyms": ["centella asiatica leaf extract", "cica"],
+    "activeClass": "soothing",
+    "pubmedTerms": ["centella asiatica"]
+  },
+  {
+    "canonical": "madecassoside",
+    "displayName": "Madecassoside",
+    "synonyms": [],
+    "activeClass": "soothing",
+    "pubmedTerms": ["madecassoside"]
+  },
+  {
+    "canonical": "avena sativa kernel flour",
+    "displayName": "Colloidal Oatmeal",
+    "synonyms": ["colloidal oatmeal", "avena sativa (oat) kernel flour"],
+    "activeClass": "soothing",
+    "pubmedTerms": ["colloidal oatmeal"]
+  },
+  {
+    "canonical": "zinc pca",
+    "displayName": "Zinc PCA",
+    "synonyms": [],
+    "activeClass": "antimicrobial",
+    "pubmedTerms": ["zinc PCA", "topical zinc"]
+  },
+  {
+    "canonical": "sulfur",
+    "displayName": "Sulfur",
+    "synonyms": ["sulphur"],
+    "activeClass": "sulfur",
+    "pubmedTerms": ["sulfur acne"]
+  },
+  {
+    "canonical": "melaleuca alternifolia leaf oil",
+    "displayName": "Tea Tree Oil",
+    "synonyms": ["tea tree oil"],
+    "activeClass": "antimicrobial",
+    "pubmedTerms": ["tea tree oil"]
+  },
+  {
+    "canonical": "camellia sinensis leaf extract",
+    "displayName": "Green Tea Extract",
+    "synonyms": ["green tea extract"],
+    "activeClass": "antioxidant",
+    "pubmedTerms": ["green tea topical", "camellia sinensis"]
+  },
+  {
+    "canonical": "resveratrol",
+    "displayName": "Resveratrol",
+    "synonyms": [],
+    "activeClass": "antioxidant",
+    "pubmedTerms": ["resveratrol topical"]
+  },
+  {
+    "canonical": "ferulic acid",
+    "displayName": "Ferulic Acid",
+    "synonyms": [],
+    "activeClass": "antioxidant",
+    "pubmedTerms": ["ferulic acid"]
+  },
+  {
+    "canonical": "tocopherol",
+    "displayName": "Vitamin E (Tocopherol)",
+    "synonyms": ["vitamin e", "tocopheryl acetate"],
+    "activeClass": "antioxidant",
+    "pubmedTerms": ["topical vitamin E", "tocopherol"]
+  },
+  {
+    "canonical": "copper tripeptide-1",
+    "displayName": "Copper Peptide",
+    "synonyms": ["ghk-cu"],
+    "activeClass": "peptide",
+    "pubmedTerms": ["GHK-Cu", "copper peptide"]
+  },
+  {
+    "canonical": "palmitoyl pentapeptide-4",
+    "displayName": "Palmitoyl Pentapeptide-4",
+    "synonyms": ["matrixyl"],
+    "activeClass": "peptide",
+    "pubmedTerms": ["palmitoyl pentapeptide"]
+  },
+  {
+    "canonical": "acetyl hexapeptide-8",
+    "displayName": "Acetyl Hexapeptide-8",
+    "synonyms": ["argireline", "acetyl hexapeptide-3"],
+    "activeClass": "peptide",
+    "pubmedTerms": ["acetyl hexapeptide"]
+  },
+  {
+    "canonical": "ectoin",
+    "displayName": "Ectoin",
+    "synonyms": ["ectoine"],
+    "activeClass": "soothing",
+    "pubmedTerms": ["ectoine"]
+  },
+  {
+    "canonical": "polyglutamic acid",
+    "displayName": "Polyglutamic Acid",
+    "synonyms": ["sodium polyglutamate"],
+    "activeClass": "humectant_active",
+    "pubmedTerms": ["polyglutamic acid skin"]
+  },
+  {
+    "canonical": "snail secretion filtrate",
+    "displayName": "Snail Mucin",
+    "synonyms": ["snail mucin"],
+    "activeClass": "soothing",
+    "pubmedTerms": ["snail secretion"]
+  },
+  {
+    "canonical": "zinc oxide",
+    "displayName": "Zinc Oxide",
+    "synonyms": [],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["zinc oxide sunscreen"]
+  },
+  {
+    "canonical": "titanium dioxide",
+    "displayName": "Titanium Dioxide",
+    "synonyms": [],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["titanium dioxide sunscreen"]
+  },
+  {
+    "canonical": "butyl methoxydibenzoylmethane",
+    "displayName": "Avobenzone",
+    "synonyms": ["avobenzone"],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["avobenzone"]
+  },
+  {
+    "canonical": "bis-ethylhexyloxyphenol methoxyphenyl triazine",
+    "displayName": "Bemotrizinol (Tinosorb S)",
+    "synonyms": ["bemotrizinol", "tinosorb s"],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["bemotrizinol"]
+  },
+  {
+    "canonical": "methylene bis-benzotriazolyl tetramethylbutylphenol",
+    "displayName": "Bisoctrizole (Tinosorb M)",
+    "synonyms": ["bisoctrizole", "tinosorb m"],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["bisoctrizole"]
+  },
+  {
+    "canonical": "diethylamino hydroxybenzoyl hexyl benzoate",
+    "displayName": "Uvinul A Plus",
+    "synonyms": ["uvinul a plus"],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["diethylamino hydroxybenzoyl hexyl benzoate"]
+  },
+  {
+    "canonical": "ethylhexyl methoxycinnamate",
+    "displayName": "Octinoxate",
+    "synonyms": ["octinoxate", "octyl methoxycinnamate"],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["octinoxate"]
+  },
+  {
+    "canonical": "homosalate",
+    "displayName": "Homosalate",
+    "synonyms": [],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["homosalate"]
+  },
+  {
+    "canonical": "octocrylene",
+    "displayName": "Octocrylene",
+    "synonyms": [],
+    "activeClass": "uv_filter",
+    "pubmedTerms": ["octocrylene"]
+  }
+]
+

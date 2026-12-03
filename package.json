@@ -13,12 +13,12 @@
     "test:e2e": "playwright test",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
-    "seed": "tsx scripts/seed-ingredients.ts",
-    "import:cosing": "tsx scripts/import-cosing.ts",
-    "import:obf": "tsx scripts/import-obf-dump.ts",
-    "warm-cache": "tsx scripts/warm-cache.ts",
-    "verify-rules": "tsx scripts/verify-rule-citations.ts",
-    "evals": "tsx evals/run-evals.ts"
+    "seed": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/seed-ingredients.ts",
+    "import:cosing": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/import-cosing.ts",
+    "import:obf": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/import-obf-dump.ts",
+    "warm-cache": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/warm-cache.ts",
+    "verify-rules": "tsx --conditions=react-server --env-file-if-exists=.env.local scripts/verify-rule-citations.ts",
+    "evals": "tsx --conditions=react-server --env-file-if-exists=.env.local evals/run-evals.ts"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",

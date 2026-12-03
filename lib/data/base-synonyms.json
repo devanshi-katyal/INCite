@@ -1,0 +1,53 @@
+{
+  "aqua": { "canonical": "water", "role": "solvent" },
+  "water": { "canonical": "water", "role": "solvent" },
+  "eau": { "canonical": "water", "role": "solvent" },
+  "glycerin": { "canonical": "glycerin", "role": "humectant" },
+  "glycerine": { "canonical": "glycerin", "role": "humectant" },
+  "butylene glycol": { "canonical": "butylene glycol", "role": "humectant" },
+  "propanediol": { "canonical": "propanediol", "role": "humectant" },
+  "propylene glycol": { "canonical": "propylene glycol", "role": "humectant" },
+  "pentylene glycol": { "canonical": "pentylene glycol", "role": "humectant" },
+  "squalane": { "canonical": "squalane", "role": "emollient" },
+  "dimethicone": { "canonical": "dimethicone", "role": "occlusive" },
+  "petrolatum": { "canonical": "petrolatum", "role": "occlusive" },
+  "cetyl alcohol": { "canonical": "cetyl alcohol", "role": "emollient" },
+  "cetearyl alcohol": { "canonical": "cetearyl alcohol", "role": "emollient" },
+  "stearyl alcohol": { "canonical": "stearyl alcohol", "role": "emollient" },
+  "behenyl alcohol": { "canonical": "behenyl alcohol", "role": "emollient" },
+  "caprylic/capric triglyceride": {
+    "canonical": "caprylic/capric triglyceride",
+    "role": "emollient"
+  },
+  "phenoxyethanol": { "canonical": "phenoxyethanol", "role": "preservative" },
+  "ethylhexylglycerin": {
+    "canonical": "ethylhexylglycerin",
+    "role": "preservative"
+  },
+  "sodium benzoate": { "canonical": "sodium benzoate", "role": "preservative" },
+  "potassium sorbate": {
+    "canonical": "potassium sorbate",
+    "role": "preservative"
+  },
+  "xanthan gum": { "canonical": "xanthan gum", "role": "thickener" },
+  "carbomer": { "canonical": "carbomer", "role": "thickener" },
+  "sodium hydroxide": {
+    "canonical": "sodium hydroxide",
+    "role": "ph_adjuster"
+  },
+  "citric acid": { "canonical": "citric acid", "role": "ph_adjuster" },
+  "disodium edta": { "canonical": "disodium edta", "role": "other" },
+  "sodium laureth sulfate": {
+    "canonical": "sodium laureth sulfate",
+    "role": "surfactant"
+  },
+  "sodium lauryl sulfate": {
+    "canonical": "sodium lauryl sulfate",
+    "role": "surfactant"
+  },
+  "cocamidopropyl betaine": {
+    "canonical": "cocamidopropyl betaine",
+    "role": "surfactant"
+  }
+}
+

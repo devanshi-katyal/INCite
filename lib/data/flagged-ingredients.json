@@ -1,0 +1,219 @@
+[
+  {
+    "canonical": "parfum",
+    "displayName": "Fragrance",
+    "synonyms": ["fragrance", "perfume", "aroma"],
+    "role": "fragrance",
+    "pubmedTerms": ["fragrance contact dermatitis"]
+  },
+  {
+    "canonical": "linalool",
+    "displayName": "Linalool",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["linalool contact allergy"]
+  },
+  {
+    "canonical": "limonene",
+    "displayName": "Limonene",
+    "synonyms": ["d-limonene"],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["limonene contact allergy"]
+  },
+  {
+    "canonical": "citronellol",
+    "displayName": "Citronellol",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["fragrance allergens contact dermatitis"]
+  },
+  {
+    "canonical": "geraniol",
+    "displayName": "Geraniol",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["geraniol contact allergy"]
+  },
+  {
+    "canonical": "eugenol",
+    "displayName": "Eugenol",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["eugenol contact allergy"]
+  },
+  {
+    "canonical": "isoeugenol",
+    "displayName": "Isoeugenol",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["isoeugenol contact allergy"]
+  },
+  {
+    "canonical": "coumarin",
+    "displayName": "Coumarin",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["fragrance allergens contact dermatitis"]
+  },
+  {
+    "canonical": "citral",
+    "displayName": "Citral",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["citral contact allergy"]
+  },
+  {
+    "canonical": "cinnamal",
+    "displayName": "Cinnamal",
+    "synonyms": ["cinnamaldehyde"],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["cinnamal contact allergy"]
+  },
+  {
+    "canonical": "hexyl cinnamal",
+    "displayName": "Hexyl Cinnamal",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["fragrance allergens contact dermatitis"]
+  },
+  {
+    "canonical": "benzyl salicylate",
+    "displayName": "Benzyl Salicylate",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["fragrance allergens contact dermatitis"]
+  },
+  {
+    "canonical": "benzyl benzoate",
+    "displayName": "Benzyl Benzoate",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["fragrance allergens contact dermatitis"]
+  },
+  {
+    "canonical": "farnesol",
+    "displayName": "Farnesol",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["fragrance allergens contact dermatitis"]
+  },
+  {
+    "canonical": "hydroxycitronellal",
+    "displayName": "Hydroxycitronellal",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["hydroxycitronellal allergy"]
+  },
+  {
+    "canonical": "alpha-isomethyl ionone",
+    "displayName": "Alpha-Isomethyl Ionone",
+    "synonyms": [],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["fragrance allergens contact dermatitis"]
+  },
+  {
+    "canonical": "evernia prunastri extract",
+    "displayName": "Oakmoss Extract",
+    "synonyms": ["oakmoss"],
+    "role": "fragrance_allergen",
+    "pubmedTerms": ["oak moss contact allergy"]
+  },
+  {
+    "canonical": "lavandula angustifolia oil",
+    "displayName": "Lavender Oil",
+    "synonyms": ["lavender oil"],
+    "role": "essential_oil",
+    "pubmedTerms": ["lavender oil contact dermatitis"]
+  },
+  {
+    "canonical": "citrus aurantium bergamia peel oil",
+    "displayName": "Bergamot Oil",
+    "synonyms": ["bergamot oil"],
+    "role": "essential_oil",
+    "pubmedTerms": ["bergamot phototoxicity"]
+  },
+  {
+    "canonical": "citrus limon peel oil",
+    "displayName": "Lemon Peel Oil",
+    "synonyms": ["lemon oil"],
+    "role": "essential_oil",
+    "pubmedTerms": ["citrus oil phototoxicity"]
+  },
+  {
+    "canonical": "mentha piperita oil",
+    "displayName": "Peppermint Oil",
+    "synonyms": ["peppermint oil"],
+    "role": "essential_oil",
+    "pubmedTerms": ["peppermint oil contact dermatitis"]
+  },
+  {
+    "canonical": "eucalyptus globulus leaf oil",
+    "displayName": "Eucalyptus Oil",
+    "synonyms": ["eucalyptus oil"],
+    "role": "essential_oil",
+    "pubmedTerms": ["eucalyptus oil contact dermatitis"]
+  },
+  {
+    "canonical": "alcohol denat.",
+    "displayName": "Denatured Alcohol",
+    "synonyms": [
+      "alcohol denat",
+      "sd alcohol",
+      "sd alcohol 40",
+      "ethanol",
+      "alcohol"
+    ],
+    "role": "drying_alcohol",
+    "pubmedTerms": ["ethanol skin barrier"]
+  },
+  {
+    "canonical": "isopropyl alcohol",
+    "displayName": "Isopropyl Alcohol",
+    "synonyms": [],
+    "role": "drying_alcohol",
+    "pubmedTerms": ["ethanol skin barrier"]
+  },
+  {
+    "canonical": "methylisothiazolinone",
+    "displayName": "Methylisothiazolinone",
+    "synonyms": ["mit"],
+    "role": "preservative",
+    "pubmedTerms": ["methylisothiazolinone contact allergy"]
+  },
+  {
+    "canonical": "methylchloroisothiazolinone",
+    "displayName": "Methylchloroisothiazolinone",
+    "synonyms": [],
+    "role": "preservative",
+    "pubmedTerms": ["methylchloroisothiazolinone contact allergy"]
+  },
+  {
+    "canonical": "dmdm hydantoin",
+    "displayName": "DMDM Hydantoin",
+    "synonyms": [],
+    "role": "preservative",
+    "pubmedTerms": ["formaldehyde releaser contact allergy"]
+  },
+  {
+    "canonical": "imidazolidinyl urea",
+    "displayName": "Imidazolidinyl Urea",
+    "synonyms": [],
+    "role": "preservative",
+    "pubmedTerms": ["formaldehyde releaser contact allergy"]
+  },
+  {
+    "canonical": "diazolidinyl urea",
+    "displayName": "Diazolidinyl Urea",
+    "synonyms": [],
+    "role": "preservative",
+    "pubmedTerms": ["formaldehyde releaser contact allergy"]
+  },
+  {
+    "canonical": "quaternium-15",
+    "displayName": "Quaternium-15",
+    "synonyms": [],
+    "role": "preservative",
+    "pubmedTerms": ["formaldehyde releaser contact allergy"]
+  }
+]
+
