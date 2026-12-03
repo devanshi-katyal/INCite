@@ -9,3 +9,5 @@
 - 2026-12-03 — Omitted `import "server-only";` from `lib/db/schema.ts` while keeping it on `lib/db/client.ts` and `lib/db/queries.ts` — `drizzle-kit` loads `schema.ts` in plain Node without `react-server` conditions.
 - 2026-12-03 — Added `scripts/lib/csv.ts` for RFC-4180 CSV parsing and CosIng header scanning — avoids adding an external CSV dependency outside `SPEC.md` §1.
 - 2026-12-03 — Added `--conditions=react-server --env-file-if-exists=.env.local` to `tsx` scripts in `package.json` — lets CLI scripts load `.env.local` and import `server-only` modules in Node 22+.
+- 2026-12-03 — Added `stopNodes: ["*.ArticleTitle", "*.AbstractText"]` + `cleanXmlText` in `lib/sources/pubmed.ts` — prevents `fast-xml-parser` from scrambling inline `<i>`/`<sup>` words in PubMed titles and abstracts while preserving `p < 0.05` entities.
+- 2026-12-03 — Added `scripts/record-pubmed-fixtures.ts` (explicitly requested in Milestone 5) — one-off fixture recorder for real PubMed API responses.
