@@ -17,3 +17,5 @@
 - 2026-12-03 — Normalized `total` via `Number(capped.toPrecision(12))` before rounding to 1 decimal in `lib/pipeline/score-product.ts` — avoids IEEE-754 drift (e.g., `1.5 * 0.7 = 1.0499999999999998`) rounding `1.05` down to `1.0`.
 - 2026-12-03 — Included `abstract` on `ResearchedClaim` in `lib/pipeline/research-ingredient.ts` (stripped before `ProductReport.citations`) — needed by `verifyNarrative` (§8.11 step 3) to verify `title + abstract` contains mentioned ingredients.
 - 2026-12-03 — Added `scripts/smoke-analyze.ts` (explicitly requested in Milestone 8) — end-to-end CLI smoke test for `analyzeProduct`.
+- 2026-12-03 — Removed `cacheComponents: true` and `partialPrefetching: true` (added by `create-next-app` 16.4.6) from `next.config.ts` — `cacheComponents` is incompatible with `export const runtime = "nodejs"` required by `SPEC.md` §10 on API routes.
+- 2026-12-04 — Added `scripts/smoke-resolve.ts` (explicitly requested in Milestone 9) — verifies live product resolution across DB, Open Beauty Facts, grounded web search, and barcode.
