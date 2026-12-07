@@ -19,4 +19,13 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
+      - run: pnpm build
+        env:
+          GEMINI_API_KEY: dummy
+          GEMINI_MODEL: dummy
+          DATABASE_URL: postgres://u:p@localhost:5432/db
+          NCBI_API_KEY: dummy
+          NCBI_EMAIL: ci@example.com
+          OBF_USER_AGENT: INCIte/0.1 (contact: ci@example.com)
+          IP_HASH_SALT: dummy-salt
 
